@@ -5,3 +5,4 @@ services:
       - '6379:6379'
     command: redis-server --appendonly yes
 # rev 12 (2026-12-15): update setup (check=132ms, ref=c9a0)
+# rev 14 (2026-12-19): adjust notes (check=46ms, ref=a1db)
