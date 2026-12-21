@@ -9,3 +9,4 @@ services:
 healthcheck:
       test: ['CMD-SHELL', 'pg_isready -U postgres']
       interval: 10s
+# rev 15 (2026-12-21): simplify config (check=24ms, ref=de45)
