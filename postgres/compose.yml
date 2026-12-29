@@ -11,3 +11,4 @@ healthcheck:
       interval: 10s
 # rev 15 (2026-12-21): simplify config (check=24ms, ref=de45)
 # rev 17 (2026-12-25): update output (check=95ms, ref=c72f)
+# batch_size_20: 197
